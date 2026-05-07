@@ -1,0 +1,209 @@
+IP,Port,NVT Name,CVSS,Severity,QoD,Solution Type,Risk Score,Priority Tier,Solution
+192.168.230.129,8787.0,Distributed Ruby (dRuby/DRb) Multiple RCE Vulnerabilities,10.0,Critical,99,Mitigation,144.85,P1 - Fix Immediately,"Administrators of environments that rely on Distributed Ruby should ensure that
+  appropriate controls are in place. Code-level controls may include:
+
+  - Implementing taint on untrusted input
+
+  - Setting $SAFE levels appropriately (>=2 is recommended if untrusted hosts are allowed to submit Ruby commands, and >=3 may be appropriate)
+
+  - Including drb/acl.rb to set ACLEntry to restrict access to trusted hosts"
+192.168.230.129,1524.0,Possible Backdoor: Ingreslock,10.0,Critical,99,Workaround,142.85,P1 - Fix Immediately,A whole cleanup of the infected system is recommended.
+      192.168.230.129,512.0,The rexec service is running,10.0,Critical,80,Mitigation,142.0,P1 - Fix Immediately,"Disable the rexec service and use alternatives like SSH
+  instead."
+192.168.230.129,8009.0,Apache Tomcat AJP RCE Vulnerability (Ghostcat) - Active Check,9.8,Critical,99,VendorFix,137.85,P1 - Fix Immediately,"'- Update Apache Tomcat to version 7.0.100, 8.5.51, 9.0.31 or
+  later
+
+  - For other products using Tomcat please contact the vendor for more information on fixed
+  versions"
+192.168.230.129,21.0,vsftpd Compromised Source Packages Backdoor Vulnerability - Active Check,9.8,Critical,99,VendorFix,137.85,P1 - Fix Immediately,"The repaired package can be downloaded from the referenced
+  vendor homepage. Please validate the package with its signature."
+192.168.230.129,6200.0,vsftpd Compromised Source Packages Backdoor Vulnerability - Active Check,9.8,Critical,99,VendorFix,137.85,P1 - Fix Immediately,"The repaired package can be downloaded from the referenced
+  vendor homepage. Please validate the package with its signature."
+192.168.230.129,80.0,TWiki < 4.2.4 Multiple XSS / Command Execution Vulnerabilities,10.0,Critical,80,VendorFix,137.0,P1 - Fix Immediately,Update to version 4.2.4 or later.
+192.168.230.129,5432.0,PostgreSQL Default Credentials (PostgreSQL Protocol),9.0,Critical,99,Mitigation,134.85,P1 - Fix Immediately,Change the password as soon as possible.
+192.168.230.129,5900.0,VNC Brute Force Login,9.0,Critical,95,Mitigation,134.25,P1 - Fix Immediately,"Change the password to something hard to guess or enable
+  password protection at all."
+192.168.230.129,3632.0,DistCC RCE Vulnerability (CVE-2004-2687),9.3,Critical,99,VendorFix,132.85,P1 - Fix Immediately,"Vendor updates are available. Please see the references for
+  more information.
+
+  For more information about DistCC's security see the references."
+192.168.230.129,80.0,EasyPHP Webserver <= 12.1 Multiple Vulnerabilities - Active Check,7.5,High,99,WillNotFix,124.85,P1 - Fix Immediately,"No known solution was made available for at least one year
+  since the disclosure of this vulnerability. Likely none will be provided anymore. General solution
+  options are to upgrade to a newer release, disable respective features, remove the product or
+  replace the product by another one."
+192.168.230.129,,Operating System (OS) End of Life (EOL) Detection,10.0,Critical,80,Mitigation,122.0,P1 - Fix Immediately,"Update the OS on the remote host to a version which is still
+  supported and receiving security updates by the vendor.
+
+  Note / Important: Please create an override for this result if the target host is a:
+
+  - Windows system with Extended Security Updates (ESU)
+
+  - System with additional 3rd-party / non-vendor security updates like e.g. from 'TuxCare',
+  'Freexian Extended LTS' or similar"
+192.168.230.129,80.0,Test HTTP dangerous methods,7.5,High,99,Mitigation,119.85,P2 - Fix This Sprint,"Use access restrictions to these dangerous HTTP methods
+  or disable them completely."
+192.168.230.129,21.0,FTP Brute Force Logins With Default Credentials Reporting,7.5,High,95,Mitigation,119.25,P2 - Fix This Sprint,Change the password as soon as possible.
+192.168.230.129,2121.0,FTP Brute Force Logins With Default Credentials Reporting,7.5,High,95,Mitigation,119.25,P2 - Fix This Sprint,Change the password as soon as possible.
+192.168.230.129,6697.0,UnrealIRCd Authentication Spoofing Vulnerability,8.1,High,80,VendorFix,118.0,P2 - Fix This Sprint,"Update to version 3.2.10.7, 4.0.6 or later."
+192.168.230.129,22.0,Riello NetMan 204 Default Credentials (SSH),7.5,High,100,Workaround,118.0,P2 - Fix This Sprint,Change the password of the affected account(s).
+192.168.230.129,1099.0,Java RMI Server Insecure Default Configuration RCE Vulnerability - Active Check,7.5,High,95,Workaround,117.25,P2 - Fix This Sprint,"Disable class-loading. Please contact the vendor of the
+  affected system for additional guidance."
+192.168.230.129,80.0,"PHP < 5.3.13, 5.4.x < 5.4.3 Multiple Vulnerabilities - Active Check",7.5,High,95,VendorFix,114.25,P2 - Fix This Sprint,"PHP: Update to version 5.3.13, 5.4.3 or later
+
+  - Other products / applications: Please contact the vendor for a solution"
+192.168.230.129,5432.0,SSL/TLS: OpenSSL CCS Man in the Middle Security Bypass Vulnerability,7.4,High,70,VendorFix,109.5,P2 - Fix This Sprint,Updates are available. Please see the references for more information.
+192.168.230.129,25.0,Multiple Vendors STARTTLS Implementation Plaintext Arbitrary Command Injection Vulnerability,6.8,Medium,99,VendorFix,107.85,P2 - Fix This Sprint,"Updates are available. Please see the references for more
+  information."
+192.168.230.129,21.0,Anonymous FTP Login Reporting,6.4,Medium,80,Mitigation,106.0,P2 - Fix This Sprint,"If you do not want to share files, you should disable anonymous
+  logins."
+192.168.230.129,80.0,TWiki Cross-Site Request Forgery Vulnerability (Sep 2010),6.8,Medium,80,VendorFix,105.0,P2 - Fix This Sprint,Upgrade to TWiki version 4.3.2 or later.
+192.168.230.129,25.0,SSL/TLS: Deprecated SSLv2 and SSLv3 Protocol Detection,5.9,Medium,98,Mitigation,103.7,P2 - Fix This Sprint,"It is recommended to disable the deprecated SSLv2 and/or SSLv3
+  protocols in favor of the TLSv1.2+ protocols.
+
+  Please see the references for more resources supporting you with this task."
+192.168.230.129,5432.0,SSL/TLS: Deprecated SSLv2 and SSLv3 Protocol Detection,5.9,Medium,98,Mitigation,103.7,P2 - Fix This Sprint,"It is recommended to disable the deprecated SSLv2 and/or SSLv3
+  protocols in favor of the TLSv1.2+ protocols.
+
+  Please see the references for more resources supporting you with this task."
+192.168.230.129,5432.0,SSL/TLS: Report Weak Cipher Suites,5.9,Medium,98,Mitigation,103.7,P2 - Fix This Sprint,"The configuration of this services should be changed so that it
+  does not accept the listed weak cipher suites anymore.
+
+  Please see the references for more resources supporting you with this task."
+192.168.230.129,80.0,HTTP Debugging Methods (TRACE/TRACK) Enabled,5.8,Medium,99,Mitigation,102.85,P2 - Fix This Sprint,"Disable the TRACE and TRACK methods in your web server
+  configuration.
+
+  Please see the manual of your web server or the references for more information."
+192.168.230.129,445.0,Samba 3.0.0 <= 3.0.25rc3 MS-RPC Remote Shell Command Execution Vulnerability - Active Check,6.0,Medium,99,VendorFix,99.85,P2 - Fix This Sprint,"Updates are available. Please see the referenced vendor
+  advisory."
+192.168.230.129,80.0,QWikiwiki directory traversal vulnerability,5.0,Medium,99,WillNotFix,99.85,P2 - Fix This Sprint,"No known solution was made available for at least one year since the disclosure
+  of this vulnerability. Likely none will be provided anymore. General solution options are to upgrade to a newer
+  release, disable respective features, remove the product or replace the product by another one."
+192.168.230.129,80.0,awiki <= 20100125 Multiple LFI Vulnerabilities - Active Check,5.0,Medium,99,WillNotFix,99.85,P2 - Fix This Sprint,"No known solution was made available for at least one year
+  since the disclosure of this vulnerability. Likely none will be provided anymore. General
+  solution options are to upgrade to a newer release, disable respective features, remove the
+  product or replace the product by another one."
+192.168.230.129,80.0,jQuery < 1.9.0 XSS Vulnerability,6.1,Medium,80,VendorFix,98.0,P2 - Fix This Sprint,Update to version 1.9.0 or later.
+192.168.230.129,80.0,TWiki < 6.1.0 XSS Vulnerability,6.1,Medium,80,VendorFix,98.0,P2 - Fix This Sprint,Update to version 6.1.0 or later.
+192.168.230.129,80.0,TWiki CSRF Vulnerability,6.0,Medium,80,VendorFix,97.0,P2 - Fix This Sprint,Upgrade to version 4.3.1 or later.
+192.168.230.129,5432.0,SSL/TLS: Server Certificate / Certificate in Chain with RSA keys less than 2048 bits,5.3,Medium,80,Mitigation,95.0,P2 - Fix This Sprint,"Replace the certificate with a stronger key and reissue the
+  certificates it signed."
+192.168.230.129,22.0,Weak Host Key Algorithm(s) (SSH),5.3,Medium,80,Mitigation,95.0,P2 - Fix This Sprint,Disable the reported weak host key algorithm(s).
+192.168.230.129,22.0,Weak Key Exchange (KEX) Algorithm(s) Supported (SSH),5.3,Medium,80,Mitigation,95.0,P2 - Fix This Sprint,"Disable the reported weak KEX algorithm(s)
+
+  - 1024-bit MODP group / prime KEX algorithms:
+
+  Alternatively use elliptic-curve Diffie-Hellmann in general, e.g. Curve 25519."
+192.168.230.129,25.0,SSL/TLS: Server Certificate / Certificate in Chain with RSA keys less than 2048 bits,5.3,Medium,80,Mitigation,95.0,P2 - Fix This Sprint,"Replace the certificate with a stronger key and reissue the
+  certificates it signed."
+192.168.230.129,25.0,SSL/TLS: Certificate Expired,5.0,Medium,99,Mitigation,94.85,P2 - Fix This Sprint,Replace the SSL/TLS certificate by a new one.
+192.168.230.129,5432.0,SSL/TLS: Certificate Expired,5.0,Medium,99,Mitigation,94.85,P2 - Fix This Sprint,Replace the SSL/TLS certificate by a new one.
+192.168.230.129,80.0,phpinfo() Output Reporting (HTTP),5.3,Medium,80,Workaround,93.0,P2 - Fix This Sprint,Delete the listed files or restrict access to them.
+192.168.230.129,25.0,Check if Mailserver answer to VRFY and EXPN requests,5.0,Medium,99,Workaround,92.85,P2 - Fix This Sprint,"Disable VRFY and/or EXPN on your Mailserver.
+
+  For postfix add 'disable_vrfy_command=yes' in 'main.cf'.
+
+  For Sendmail add the option 'O PrivacyOptions=goaway'.
+
+  It is suggested that, if you really want to publish this type of information, you use a mechanism
+  that legitimate users actually know about, such as Finger or HTTP."
+192.168.230.129,80.0,phpMyAdmin error.php Cross Site Scripting Vulnerability,4.3,Medium,99,WillNotFix,92.85,P2 - Fix This Sprint,"No known solution was made available for at least one year since the disclosure
+  of this vulnerability. Likely none will be provided anymore. General solution options are to upgrade to a newer
+  release, disable respective features, remove the product or replace the product by another one."
+192.168.230.129,80.0,/doc directory browsable,5.0,Medium,80,Mitigation,92.0,P2 - Fix This Sprint,"Use access restrictions for the /doc directory.
+  If you use Apache you might use this in your access.conf:
+
+  <Directory /usr/doc>
+  AllowOverride None
+  order deny, allow
+  deny from all
+  allow from localhost
+  </Directory>"
+192.168.230.129,5900.0,VNC Server Unencrypted Data Transmission,4.8,Medium,70,Mitigation,88.5,P3 - Fix This Quarter,"Run the session over an encrypted channel provided by IPsec [RFC4301] or SSH [RFC4254].
+  Some VNC server vendors are also providing more secure Security Types within their products."
+192.168.230.129,21.0,FTP Unencrypted Cleartext Login,4.8,Medium,70,Mitigation,88.5,P3 - Fix This Quarter,"Enable FTPS or enforce the connection via the 'AUTH TLS' command. Please see
+  the manual of the FTP service for more information."
+192.168.230.129,2121.0,FTP Unencrypted Cleartext Login,4.8,Medium,70,Mitigation,88.5,P3 - Fix This Quarter,"Enable FTPS or enforce the connection via the 'AUTH TLS' command. Please see
+  the manual of the FTP service for more information."
+192.168.230.129,80.0,Cleartext Transmission of Sensitive Information via HTTP,4.8,Medium,80,Workaround,88.0,P3 - Fix This Quarter,"Enforce the transmission of sensitive data via an encrypted SSL/TLS connection.
+  Additionally make sure the host / application is redirecting all users to the secured SSL/TLS connection before
+  allowing to input sensitive data into the mentioned functions."
+192.168.230.129,5432.0,SSL/TLS: Deprecated TLSv1.0 and TLSv1.1 Protocol Detection,4.3,Medium,98,Mitigation,87.7,P3 - Fix This Quarter,"It is recommended to disable the deprecated TLSv1.0 and/or
+  TLSv1.1 protocols in favor of the TLSv1.2+ protocols.
+
+  Please see the references for more resources supporting you with this task."
+192.168.230.129,25.0,SSL/TLS: Deprecated TLSv1.0 and TLSv1.1 Protocol Detection,4.3,Medium,98,Mitigation,87.7,P3 - Fix This Quarter,"It is recommended to disable the deprecated TLSv1.0 and/or
+  TLSv1.1 protocols in favor of the TLSv1.2+ protocols.
+
+  Please see the references for more resources supporting you with this task."
+192.168.230.129,5432.0,"SSL/TLS: Renegotiation DoS Vulnerability (CVE-2011-1473, CVE-2011-5094)",5.0,Medium,70,VendorFix,85.5,P3 - Fix This Quarter,"Users should contact their vendors for specific patch
+  information.
+
+  A general solution is to remove/disable renegotiation capabilities altogether from/in the affected
+  SSL/TLS service."
+192.168.230.129,25.0,"SSL/TLS: Renegotiation DoS Vulnerability (CVE-2011-1473, CVE-2011-5094)",5.0,Medium,70,VendorFix,85.5,P3 - Fix This Quarter,"Users should contact their vendors for specific patch
+  information.
+
+  A general solution is to remove/disable renegotiation capabilities altogether from/in the affected
+  SSL/TLS service."
+192.168.230.129,22.0,Weak Encryption Algorithm(s) Supported (SSH),4.3,Medium,80,Mitigation,85.0,P3 - Fix This Quarter,Disable the reported weak encryption algorithm(s).
+192.168.230.129,80.0,Apache HTTP Server httpOnly Cookie Information Disclosure Vulnerability,4.3,Medium,99,VendorFix,82.85,P3 - Fix This Quarter,Update to Apache HTTP Server version 2.2.22 or later.
+192.168.230.129,25.0,SSL/TLS: Certificate Signed Using A Weak Signature Algorithm,4.0,Medium,80,Mitigation,82.0,P3 - Fix This Quarter,"Servers that use SSL/TLS certificates signed with a weak SHA-1, MD5, MD4 or MD2 hashing algorithm will need to obtain new
+  SHA-2 signed SSL/TLS certificates to avoid web browser SSL/TLS certificate warnings."
+192.168.230.129,5432.0,SSL/TLS: Certificate Signed Using A Weak Signature Algorithm,4.0,Medium,80,Mitigation,82.0,P3 - Fix This Quarter,"Servers that use SSL/TLS certificates signed with a weak SHA-1, MD5, MD4 or MD2 hashing algorithm will need to obtain new
+  SHA-2 signed SSL/TLS certificates to avoid web browser SSL/TLS certificate warnings."
+192.168.230.129,80.0,jQuery < 1.6.3 XSS Vulnerability,4.3,Medium,80,VendorFix,80.0,P3 - Fix This Quarter,Update to version 1.6.3 or later.
+192.168.230.129,25.0,SSL/TLS: RSA Temporary Key Handling RSA_EXPORT Downgrade Issue (FREAK),4.3,Medium,80,VendorFix,80.0,P3 - Fix This Quarter,"'- Remove support for 'RSA_EXPORT' cipher suites from the
+  service. Please see the references for more resources supporting you with this task.
+
+  - If the service is using OpenSSL: Update to version 0.9.8zd, 1.0.0p, 1.0.1k or later."
+192.168.230.129,25.0,SSL/TLS: Diffie-Hellman Key Exchange Insufficient DH Group Strength Vulnerability,4.0,Medium,80,Workaround,80.0,P3 - Fix This Quarter,"'- Deploy (Ephemeral) Elliptic-Curve Diffie-Hellman (ECDHE) or use
+  a 2048-bit or stronger Diffie-Hellman group. Please see the references for more resources
+  supporting you with this task.
+
+  - For Apache Web Servers: Beginning with version 2.4.7, mod_ssl will use DH parameters which
+  include primes with lengths of more than 1024 bits."
+192.168.230.129,5432.0,SSL/TLS: Diffie-Hellman Key Exchange Insufficient DH Group Strength Vulnerability,4.0,Medium,80,Workaround,80.0,P3 - Fix This Quarter,"'- Deploy (Ephemeral) Elliptic-Curve Diffie-Hellman (ECDHE) or use
+  a 2048-bit or stronger Diffie-Hellman group. Please see the references for more resources
+  supporting you with this task.
+
+  - For Apache Web Servers: Beginning with version 2.4.7, mod_ssl will use DH parameters which
+  include primes with lengths of more than 1024 bits."
+192.168.230.129,25.0,SSL/TLS: SSLv3 Protocol CBC Cipher Suites Information Disclosure Vulnerability (POODLE),3.4,Low,80,Mitigation,76.0,P3 - Fix This Quarter,"Possible Mitigations are:
+
+  - Disable SSLv3
+
+  - Disable cipher suites supporting CBC cipher modes
+
+  - Enable TLS_FALLBACK_SCSV if the service is providing TLSv1.0+"
+192.168.230.129,5432.0,SSL/TLS: SSLv3 Protocol CBC Cipher Suites Information Disclosure Vulnerability (POODLE),3.4,Low,80,Mitigation,76.0,P3 - Fix This Quarter,"Possible Mitigations are:
+
+  - Disable SSLv3
+
+  - Disable cipher suites supporting CBC cipher modes
+
+  - Enable TLS_FALLBACK_SCSV if the service is providing TLSv1.0+"
+192.168.230.129,25.0,SSL/TLS: DHE_EXPORT MITM Security Bypass Vulnerability (LogJam),3.7,Low,80,VendorFix,74.0,P3 - Fix This Quarter,"'- Remove support for 'DHE_EXPORT' cipher
+  suites from the service. Please see the references for more resources supporting you with this
+  task.
+
+  - If the service is using OpenSSL: Update to version 1.0.1n, 1.0.2b or later."
+192.168.230.129,22.0,Weak MAC Algorithm(s) Supported (SSH),2.6,Low,80,Mitigation,68.0,P4 - Track and Monitor,Disable the reported weak MAC algorithm(s).
+192.168.230.129,,TCP Timestamps Information Disclosure,2.6,Low,80,Mitigation,48.0,P4 - Track and Monitor,"To disable TCP timestamps on linux add the line
+  'net.ipv4.tcp_timestamps = 0' to /etc/sysctl.conf. Execute 'sysctl -p' to apply the settings at
+  runtime.
+
+  To disable TCP timestamps on Windows execute 'netsh int tcp set global timestamps=disabled'
+
+  Starting with Windows Server 2008 and Vista, the timestamp can not be completely disabled.
+
+  The default behavior of the TCP/IP stack on this Systems is to not use the Timestamp options when
+  initiating TCP connections, but use them if the TCP peer that is initiating communication includes
+  them in their synchronize (SYN) segment.
+
+  See the references for more information."
+192.168.230.129,,ICMP Timestamp Reply Information Disclosure,2.1,Low,80,Mitigation,43.0,P4 - Track and Monitor,"Various mitigations are possible:
+
+  - Disable the support for ICMP timestamp on the remote host completely
+
+  - Protect the remote host by a firewall, and block ICMP packets passing through the firewall in
+  either direction (either completely or only for untrusted networks)"
